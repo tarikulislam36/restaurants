@@ -1,11 +1,1297 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>restaurants</title>
+
+    <title>La Piazza | Premium Restaurant</title>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"/>
+
+    <style>
+
+        body{
+            font-family:'Inter',sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+    </style>
+
 </head>
-<body>
-    
+
+<body class="bg-white">
+
+
+<!-- =========================
+        NAVBAR
+========================== -->
+
+<nav class="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-black/40 border-b border-white/10">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="h-20 flex justify-between items-center">
+
+            <!-- Logo -->
+
+            <div>
+
+                <h1 class="text-3xl font-black text-white tracking-wide">
+
+                    La Piazza
+
+                </h1>
+
+            </div>
+
+            <!-- Desktop Menu -->
+
+            <div class="hidden lg:flex gap-10">
+
+                <a href="#" class="text-white hover:text-orange-400 transition">
+
+                    Home
+
+                </a>
+
+                <a href="#" class="text-white hover:text-orange-400 transition">
+
+                    About
+
+                </a>
+
+                <a href="#" class="text-white hover:text-orange-400 transition">
+
+                    Menu
+
+                </a>
+
+                <a href="#" class="text-white hover:text-orange-400 transition">
+
+                    Gallery
+
+                </a>
+
+                <a href="#" class="text-white hover:text-orange-400 transition">
+
+                    Contact
+
+                </a>
+
+            </div>
+
+            <!-- Buttons -->
+
+            <div class="hidden lg:flex gap-4">
+
+                <button class="px-6 py-3 rounded-full border border-white text-white hover:bg-white hover:text-black transition">
+
+                    Explore Menu
+
+                </button>
+
+                <button class="px-6 py-3 rounded-full bg-orange-500 hover:bg-orange-600 text-white transition">
+
+                    Reserve Table
+
+                </button>
+
+            </div>
+
+            <!-- Mobile Menu -->
+
+            <button id="menuBtn" class="lg:hidden text-white text-2xl">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- =========================
+        MOBILE MENU
+========================== -->
+
+<div id="mobileMenu"
+     class="fixed top-20 left-0 w-full bg-black text-white hidden z-40">
+
+    <div class="flex flex-col">
+
+        <a class="px-6 py-5 border-b border-gray-800">Home</a>
+
+        <a class="px-6 py-5 border-b border-gray-800">About</a>
+
+        <a class="px-6 py-5 border-b border-gray-800">Menu</a>
+
+        <a class="px-6 py-5 border-b border-gray-800">Gallery</a>
+
+        <a class="px-6 py-5 border-b border-gray-800">Contact</a>
+
+    </div>
+
+</div>
+
+//step 2
+<!-- ===================================================
+                    HERO SECTION
+==================================================== -->
+
+<section class="relative h-screen overflow-hidden">
+
+    <!-- Background -->
+
+    <img
+        src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2000"
+        class="absolute inset-0 w-full h-full object-cover"
+        alt=""
+    >
+
+    <!-- Overlay -->
+
+    <div class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40"></div>
+
+    <!-- Content -->
+
+    <div class="relative z-10 max-w-7xl mx-auto h-full px-6 flex items-center">
+
+        <div class="max-w-3xl">
+
+            <!-- Badge -->
+
+            <div
+                class="inline-flex items-center gap-3 bg-white/10 backdrop-blur-xl border border-white/20 rounded-full px-5 py-2 mb-8">
+
+                <span class="w-2 h-2 rounded-full bg-orange-400"></span>
+
+                <span class="text-white text-sm tracking-widest uppercase">
+
+                    Since 1998
+
+                </span>
+
+            </div>
+
+            <!-- Heading -->
+
+            <h1 class="text-white font-black leading-none">
+
+                <span class="block text-5xl md:text-7xl">
+
+                    Experience
+
+                </span>
+
+                <span class="block text-6xl md:text-8xl text-orange-400 mt-2">
+
+                    Fine Dining
+
+                </span>
+
+                <span class="block text-5xl md:text-7xl mt-2">
+
+                    Redefined
+
+                </span>
+
+            </h1>
+
+            <!-- Description -->
+
+            <p class="mt-8 text-lg md:text-xl text-gray-300 leading-9 max-w-2xl">
+
+                Discover handcrafted cuisine, unforgettable ambience,
+                world-class chefs and an elevated dining experience
+                designed for every occasion.
+
+            </p>
+
+            <!-- Buttons -->
+
+            <div class="flex flex-wrap gap-5 mt-10">
+
+                <button
+                    class="px-8 py-4 rounded-full bg-orange-500 hover:bg-orange-600 text-white font-semibold transition">
+
+                    Reserve Table
+
+                </button>
+
+                <button
+                    class="px-8 py-4 rounded-full border border-white text-white hover:bg-white hover:text-black transition">
+
+                    View Menu
+
+                </button>
+
+            </div>
+
+            <!-- Bottom Info -->
+
+            <div class="flex flex-wrap gap-8 mt-14">
+
+                <!-- Google Rating -->
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="w-14 h-14 rounded-full bg-white/10 backdrop-blur-xl flex items-center justify-center">
+
+                        ⭐
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-bold">
+
+                            4.9 / 5
+
+                        </h4>
+
+                        <p class="text-gray-400 text-sm">
+
+                            Google Rating
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Location -->
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="w-14 h-14 rounded-full bg-white/10 backdrop-blur-xl flex items-center justify-center">
+
+                        📍
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-bold">
+
+                            Kolkata
+
+                        </h4>
+
+                        <p class="text-gray-400 text-sm">
+
+                            India
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Time -->
+
+                <div class="flex items-center gap-3">
+
+                    <div
+                        class="w-14 h-14 rounded-full bg-white/10 backdrop-blur-xl flex items-center justify-center">
+
+                        🕒
+
+                    </div>
+
+                    <div>
+
+                        <h4 class="text-white font-bold">
+
+                            10 AM - 11 PM
+
+                        </h4>
+
+                        <p class="text-gray-400 text-sm">
+
+                            Open Everyday
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Floating Card -->
+
+    <div
+        class="hidden lg:block absolute right-20 bottom-24 bg-white rounded-3xl shadow-2xl p-8 w-72">
+
+        <div class="text-orange-500 text-4xl mb-4">
+
+            🏆
+
+        </div>
+
+        <h3 class="text-2xl font-bold">
+
+            Award Winning
+
+        </h3>
+
+        <p class="text-gray-500 mt-3">
+
+            Recognized for exceptional cuisine,
+            hospitality and unforgettable dining experiences.
+
+        </p>
+
+    </div>
+
+    <!-- Scroll -->
+
+    <div
+        class="absolute bottom-8 left-1/2 -translate-x-1/2 text-center">
+
+        <div
+            class="w-8 h-14 border-2 border-white rounded-full flex justify-center">
+
+            <div
+                class="w-2 h-2 bg-white rounded-full mt-3 animate-bounce">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- step 3 -->
+
+<!-- ===================================================
+                    ABOUT SECTION
+==================================================== -->
+
+<section class="py-28 bg-white">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+            <!-- LEFT -->
+
+            <div class="relative">
+
+                <!-- Main Image -->
+
+                <img
+                    src="https://images.unsplash.com/photo-1552566626-52f8b828add9?q=80&w=1200"
+                    class="rounded-3xl shadow-2xl w-full object-cover h-[600px]"
+                >
+
+                <!-- Small Image -->
+
+                <img
+                    src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=800"
+                    class="hidden lg:block absolute -bottom-12 -right-10 w-72 rounded-3xl border-8 border-white shadow-2xl"
+                >
+
+                <!-- Floating Experience Card -->
+
+                <div
+                    class="absolute top-10 -left-10 bg-white rounded-3xl shadow-xl px-8 py-6 hidden lg:block">
+
+                    <h2 class="text-5xl font-black text-orange-500">
+
+                        25+
+
+                    </h2>
+
+                    <p class="text-gray-600 font-medium">
+
+                        Years of Excellence
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div>
+
+                <p
+                    class="uppercase tracking-[5px] text-orange-500 font-semibold">
+
+                    OUR STORY
+
+                </p>
+
+                <h2
+                    class="text-5xl lg:text-6xl font-black text-gray-900 mt-6 leading-tight">
+
+                    Crafted With
+
+                    <span class="text-orange-500">
+
+                        Passion
+
+                    </span>
+
+                    Since 1998
+
+                </h2>
+
+                <p
+                    class="text-gray-500 leading-9 text-lg mt-8">
+
+                    We believe exceptional food begins with exceptional
+                    ingredients. Every dish is handcrafted by experienced
+                    chefs using locally sourced produce and authentic
+                    recipes to create memorable dining experiences.
+
+                </p>
+
+                <p
+                    class="text-gray-500 leading-9 text-lg mt-6">
+
+                    From intimate dinners to family celebrations, every
+                    detail is carefully designed to make every visit
+                    unforgettable.
+
+                </p>
+
+                <!-- Statistics -->
+
+                <div
+                    class="grid grid-cols-2 gap-8 mt-12">
+
+                    <div>
+
+                        <h3
+                            class="text-5xl font-black text-gray-900">
+
+                            15K+
+
+                        </h3>
+
+                        <p
+                            class="text-gray-500 mt-2">
+
+                            Happy Customers
+
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3
+                            class="text-5xl font-black text-gray-900">
+
+                            250+
+
+                        </h3>
+
+                        <p
+                            class="text-gray-500 mt-2">
+
+                            Signature Dishes
+
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3
+                            class="text-5xl font-black text-gray-900">
+
+                            4.9★
+
+                        </h3>
+
+                        <p
+                            class="text-gray-500 mt-2">
+
+                            Google Rating
+
+                        </p>
+
+                    </div>
+
+                    <div>
+
+                        <h3
+                            class="text-5xl font-black text-gray-900">
+
+                            25+
+
+                        </h3>
+
+                        <p
+                            class="text-gray-500 mt-2">
+
+                            Professional Chefs
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Chef Card -->
+
+                <div
+                    class="mt-12 p-6 rounded-3xl bg-gray-50 flex items-center gap-5">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1583394293214-28ded15ee548?q=80&w=400"
+                        class="w-20 h-20 rounded-full object-cover">
+
+                    <div>
+
+                        <h4
+                            class="font-bold text-2xl">
+
+                            Chef Marco Rossi
+
+                        </h4>
+
+                        <p
+                            class="text-gray-500">
+
+                            Executive Chef • 18 Years Experience
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <!-- Button -->
+
+                <button
+                    class="mt-12 bg-orange-500 hover:bg-orange-600 transition text-white px-8 py-4 rounded-full font-semibold">
+
+                    Discover Our Story
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- step 4 -->
+
+<!-- ===================================================
+                FEATURED DISHES
+==================================================== -->
+
+<section class="py-28 bg-gray-50">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <!-- Heading -->
+
+        <div class="text-center">
+
+            <p class="uppercase tracking-[6px] text-orange-500 font-semibold">
+
+                OUR SPECIALITIES
+
+            </p>
+
+            <h2 class="text-5xl lg:text-6xl font-black text-gray-900 mt-5">
+
+                Signature Dishes
+
+            </h2>
+
+            <p class="text-gray-500 text-lg mt-6 max-w-3xl mx-auto leading-8">
+
+                Crafted by our award-winning chefs using fresh ingredients,
+                premium spices and authentic recipes.
+
+            </p>
+
+        </div>
+
+        <!-- Categories -->
+
+        <div class="flex flex-wrap justify-center gap-4 mt-14">
+
+            <button class="px-6 py-3 rounded-full bg-orange-500 text-white">
+
+                All
+
+            </button>
+
+            <button class="px-6 py-3 rounded-full bg-white shadow">
+
+                Starters
+
+            </button>
+
+            <button class="px-6 py-3 rounded-full bg-white shadow">
+
+                Main Course
+
+            </button>
+
+            <button class="px-6 py-3 rounded-full bg-white shadow">
+
+                Desserts
+
+            </button>
+
+            <button class="px-6 py-3 rounded-full bg-white shadow">
+
+                Drinks
+
+            </button>
+
+        </div>
+
+        <!-- Cards -->
+
+        <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-8 mt-20">
+
+            <!-- Card 1 -->
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 group">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=900"
+                        class="h-72 w-full object-cover group-hover:scale-110 transition duration-700">
+
+                    <button class="absolute top-5 right-5 w-12 h-12 rounded-full bg-white shadow flex items-center justify-center">
+
+                        ❤️
+
+                    </button>
+
+                </div>
+
+                <div class="p-7">
+
+                    <div class="flex justify-between items-center">
+
+                        <h3 class="text-2xl font-bold">
+
+                            Grilled Steak
+
+                        </h3>
+
+                        <span class="text-orange-500 font-bold">
+
+                            ₹799
+
+                        </span>
+
+                    </div>
+
+                    <p class="text-gray-500 mt-4 leading-7">
+
+                        Premium grilled steak served with seasonal vegetables and signature sauce.
+
+                    </p>
+
+                    <div class="flex justify-between items-center mt-8">
+
+                        <span class="text-yellow-500">
+
+                            ⭐ 4.9
+
+                        </span>
+
+                        <button class="bg-orange-500 hover:bg-orange-600 text-white px-5 py-2 rounded-full">
+
+                            Order
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 group">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1544025162-d76694265947?q=80&w=900"
+                        class="h-72 w-full object-cover group-hover:scale-110 transition duration-700">
+
+                    <button class="absolute top-5 right-5 w-12 h-12 rounded-full bg-white shadow flex items-center justify-center">
+
+                        ❤️
+
+                    </button>
+
+                </div>
+
+                <div class="p-7">
+
+                    <div class="flex justify-between">
+
+                        <h3 class="text-2xl font-bold">
+
+                            Chicken Pasta
+
+                        </h3>
+
+                        <span class="text-orange-500 font-bold">
+
+                            ₹499
+
+                        </span>
+
+                    </div>
+
+                    <p class="text-gray-500 mt-4 leading-7">
+
+                        Creamy Italian pasta with grilled chicken, herbs and parmesan cheese.
+
+                    </p>
+
+                    <div class="flex justify-between mt-8">
+
+                        <span class="text-yellow-500">
+
+                            ⭐ 4.8
+
+                        </span>
+
+                        <button class="bg-orange-500 text-white px-5 py-2 rounded-full">
+
+                            Order
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 group">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=900"
+                        class="h-72 w-full object-cover group-hover:scale-110 transition duration-700">
+
+                    <button class="absolute top-5 right-5 w-12 h-12 rounded-full bg-white shadow flex items-center justify-center">
+
+                        ❤️
+
+                    </button>
+
+                </div>
+
+                <div class="p-7">
+
+                    <div class="flex justify-between">
+
+                        <h3 class="text-2xl font-bold">
+
+                            Wood Pizza
+
+                        </h3>
+
+                        <span class="text-orange-500 font-bold">
+
+                            ₹599
+
+                        </span>
+
+                    </div>
+
+                    <p class="text-gray-500 mt-4 leading-7">
+
+                        Handmade pizza baked in a traditional wood-fired oven.
+
+                    </p>
+
+                    <div class="flex justify-between mt-8">
+
+                        <span class="text-yellow-500">
+
+                            ⭐ 4.9
+
+                        </span>
+
+                        <button class="bg-orange-500 text-white px-5 py-2 rounded-full">
+
+                            Order
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Card 4 -->
+
+            <div class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition duration-500 group">
+
+                <div class="relative overflow-hidden">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?q=80&w=900"
+                        class="h-72 w-full object-cover group-hover:scale-110 transition duration-700">
+
+                    <button class="absolute top-5 right-5 w-12 h-12 rounded-full bg-white shadow flex items-center justify-center">
+
+                        ❤️
+
+                    </button>
+
+                </div>
+
+                <div class="p-7">
+
+                    <div class="flex justify-between">
+
+                        <h3 class="text-2xl font-bold">
+
+                            Seafood Bowl
+
+                        </h3>
+
+                        <span class="text-orange-500 font-bold">
+
+                            ₹899
+
+                        </span>
+
+                    </div>
+
+                    <p class="text-gray-500 mt-4 leading-7">
+
+                        Fresh seafood served with herbs, lemon and signature dressing.
+
+                    </p>
+
+                    <div class="flex justify-between mt-8">
+
+                        <span class="text-yellow-500">
+
+                            ⭐ 5.0
+
+                        </span>
+
+                        <button class="bg-orange-500 text-white px-5 py-2 rounded-full">
+
+                            Order
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- step 5 -->
+    <!-- ===================================================
+                SMART QR DINING
+==================================================== -->
+
+<section class="py-32 bg-white overflow-hidden">
+
+    <div class="max-w-7xl mx-auto px-6">
+
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+
+            <!-- LEFT -->
+
+            <div>
+
+                <p class="uppercase tracking-[6px] text-orange-500 font-semibold">
+
+                    SMART RESTAURANT
+
+                </p>
+
+                <h2 class="text-5xl lg:text-6xl font-black text-gray-900 mt-6 leading-tight">
+
+                    Scan.
+
+                    Order.
+
+                    Enjoy.
+
+                </h2>
+
+                <p class="text-gray-500 text-lg leading-9 mt-8">
+
+                    No waiting.
+
+                    No printed menus.
+
+                    No unnecessary delays.
+
+                    Customers simply scan the QR code placed on each table to
+                    browse the menu, place orders, call staff, pay digitally,
+                    and leave reviews—all from their own phone.
+
+                </p>
+
+                <!-- Features -->
+
+                <div class="space-y-6 mt-12">
+
+                    <div class="flex items-start gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-orange-100 flex items-center justify-center text-2xl">
+
+                            📱
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-bold text-xl">
+
+                                Scan QR Code
+
+                            </h3>
+
+                            <p class="text-gray-500 mt-2">
+
+                                Every table has its own QR code for instant access.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-orange-100 flex items-center justify-center text-2xl">
+
+                            🍽️
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-bold text-xl">
+
+                                Digital Menu
+
+                            </h3>
+
+                            <p class="text-gray-500 mt-2">
+
+                                Browse beautiful food photos, prices and offers.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-orange-100 flex items-center justify-center text-2xl">
+
+                            🛎️
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-bold text-xl">
+
+                                Call Waiter
+
+                            </h3>
+
+                            <p class="text-gray-500 mt-2">
+
+                                Need water or assistance? One tap is enough.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="flex items-start gap-5">
+
+                        <div
+                            class="w-14 h-14 rounded-2xl bg-orange-100 flex items-center justify-center text-2xl">
+
+                            💳
+
+                        </div>
+
+                        <div>
+
+                            <h3 class="font-bold text-xl">
+
+                                Digital Payment
+
+                            </h3>
+
+                            <p class="text-gray-500 mt-2">
+
+                                Pay instantly using UPI, Cards or Wallet.
+
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="relative flex justify-center">
+
+                <!-- Glow -->
+
+                <div
+                    class="absolute w-[420px] h-[420px] rounded-full bg-orange-200 blur-[120px] opacity-60">
+
+                </div>
+
+                <!-- Phone -->
+
+                <div
+                    class="relative bg-black rounded-[50px] p-4 shadow-2xl w-[340px]">
+
+                    <div class="bg-white rounded-[38px] overflow-hidden">
+
+                        <!-- Status -->
+
+                        <div class="bg-gray-100 px-5 py-4 flex justify-between">
+
+                            <span class="font-semibold">
+
+                                9:41
+
+                            </span>
+
+                            <span>
+
+                                📶 🔋
+
+                            </span>
+
+                        </div>
+
+                        <!-- Restaurant -->
+
+                        <div class="p-6">
+
+                            <div
+                                class="bg-orange-500 rounded-3xl p-6 text-white">
+
+                                <h3 class="text-2xl font-bold">
+
+                                    La Piazza
+
+                                </h3>
+
+                                <p class="opacity-80 mt-2">
+
+                                    Table 12
+
+                                </p>
+
+                            </div>
+
+                            <!-- Buttons -->
+
+                            <div class="grid grid-cols-2 gap-4 mt-6">
+
+                                <div
+                                    class="bg-gray-100 rounded-2xl p-5 text-center">
+
+                                    🍽️
+
+                                    <p class="mt-3 font-semibold">
+
+                                        Menu
+
+                                    </p>
+
+                                </div>
+
+                                <div
+                                    class="bg-gray-100 rounded-2xl p-5 text-center">
+
+                                    🛎️
+
+                                    <p class="mt-3 font-semibold">
+
+                                        Waiter
+
+                                    </p>
+
+                                </div>
+
+                                <div
+                                    class="bg-gray-100 rounded-2xl p-5 text-center">
+
+                                    💳
+
+                                    <p class="mt-3 font-semibold">
+
+                                        Pay
+
+                                    </p>
+
+                                </div>
+
+                                <div
+                                    class="bg-gray-100 rounded-2xl p-5 text-center">
+
+                                    ⭐
+
+                                    <p class="mt-3 font-semibold">
+
+                                        Review
+
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                            <!-- Order -->
+
+                            <div
+                                class="bg-green-50 border border-green-200 rounded-2xl p-5 mt-8">
+
+                                <p
+                                    class="text-green-700 font-bold">
+
+                                    Order #204
+
+                                </p>
+
+                                <p
+                                    class="text-gray-600 mt-2">
+
+                                    Preparing...
+
+                                </p>
+
+                                <div
+                                    class="w-full bg-green-100 rounded-full h-3 mt-4">
+
+                                    <div
+                                        class="bg-green-500 h-3 rounded-full w-3/4">
+
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- QR Card -->
+
+                <div
+                    class="hidden lg:block absolute -left-16 top-24 bg-white shadow-xl rounded-3xl p-6">
+
+                    <div
+                        class="w-32 h-32 bg-gray-200 rounded-xl flex items-center justify-center text-6xl">
+
+                        ▣
+
+                    </div>
+
+                    <p
+                        class="text-center mt-5 font-bold">
+
+                        Scan Me
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<script>
+
+const menuBtn=document.getElementById("menuBtn");
+
+const mobileMenu=document.getElementById("mobileMenu");
+
+menuBtn.onclick=()=>{
+
+mobileMenu.classList.toggle("hidden");
+
+}
+
+</script>
+
 </body>
+
 </html>
